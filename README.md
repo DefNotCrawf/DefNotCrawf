@@ -1,14 +1,12 @@
 - 👋 Hi, I’m @DefNotCrawf (a former student of Tempe High School, and current student of Western Sydney University.)
 - 👀 I’m interested in learning new coding languages.
-- 🌱 I’m currently learning: Java
+- 🌱 I’m currently learning: HTML, CSS & JS.
 - 💞️ I’m looking to collaborate on nothing so far.
 - 📫 How to reach me: N/A
 
-[![DefNotCrawf's GitHub stats](https://github-stats-extended.vercel.app/api?username=DefNotCrawf&rank_icon=percentile&theme=github_dark&count_private=true)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DefNotCrawf&hide_rank=true&custom_title=DefNotCrawf%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=DefNotCrawf&hide_rank=true&custom_title=DefNotCrawf%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)
 
-
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DefNotCrawf&theme=github_dark&count_private=true)](https://github.com/anuraghazra/github-readme-stats) -->
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=DefNotCrawf&langs_count=5&hide_values=true&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=DefNotCrawf&langs_count=5&hide_values=true&theme=dark_github)
 
 <!-- <sub>_Don't mind all the C++_</sub> -->
 <!---
